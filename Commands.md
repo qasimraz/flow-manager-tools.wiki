@@ -67,3 +67,63 @@ Isolate commands implement an iptables rule in the controller VM to restrict com
 `fmcheck isolate-random-ctrl-switch <seconds> [-d] [--topology=FILE]`
 
 `fmcheck isolate-ctrl-switch <switch_name> <seconds> [-d] [--topology=FILE]`
+
+## Break
+
+`fmcheck break-random-gw-switch <seconds> [-d] [--topology=FILE]`
+
+`fmcheck break-gw-switch <name> <seconds> [-d] [--topology=FILE]`
+
+`fmcheck break-random-ctrl-switch <seconds> [-d] [--topology=FILE]`
+
+`fmcheck break-ctrl-switch <switch_name> <controller_name> <seconds> [-d] [--topology=FILE]`
+
+## Delete
+
+`fmcheck delete-random-groups [-d] [--topology=FILE]`
+
+`fmcheck delete-groups <name> [-d] [--topology=FILE]`
+
+`fmcheck delete-random-flows [-d] [--topology=FILE]`
+
+`fmcheck delete-flows <name> [-d] [--topology=FILE]`
+
+## Get Stats
+
+`fmcheck get-flow-node-stats-all <node> [-d] [--topology=FILE]`
+
+`fmcheck get-flow-node-stats <node> <filter>... [-d] [--topology=FILE]`
+
+`fmcheck get-group-stats-all [-d] [--topology=FILE]`
+
+`fmcheck get-group-stats <filter>... [-d] [--topology=FILE]`
+
+`fmcheck get-group-node-stats-all <node> [-d] [--topology=FILE]`
+
+`fmcheck get-group-node-stats <node> <filter>... [-d] [--topology=FILE]`
+
+`fmcheck get-eline-stats-all [-d] [--topology=FILE]`
+
+`fmcheck get-eline-stats <filter>... [-d] [--topology=FILE]`
+
+`fmcheck get-eline-summary-all [-d] [--topology=FILE]`
+
+`fmcheck get-eline-summary <filter>... [-d] [--topology=FILE]`
+
+`fmcheck get-etree-stats-all [-d] [--topology=FILE]`
+
+`fmcheck get-etree-stats <filter>... [-d] [--topology=FILE]`
+
+`fmcheck get-etree-summary-all [-d] [--topology=FILE]`
+
+`fmcheck get-etree-summary <filter>... [-d] [--topology=FILE]`
+
+`fmcheck get-sr-summary-all [-d] [--topology=FILE]`
+
+`fmcheck get-sr-summary <source> <destination> [-d] [--topology=FILE]`
+
+`fmcheck get-node-summary [-d] [--topology=FILE]`
+
+`fmcheck get-flow-stats-all [-d] [--topology=FILE]`
+
+`fmcheck get-flow-stats <filter>... [-d] [--topology=FILE]`
