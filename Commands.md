@@ -5,7 +5,7 @@ These methods are used to verify basic functions of SDN controllers.
 - [Isolate](#isolate)
 - [Break](#break)
 - [Delete](#delete)
-- [Get Stats](#get stats)
+- [Get Stats](#get_stats)
 
 ## Verify
 
