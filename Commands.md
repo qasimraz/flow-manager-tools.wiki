@@ -1,5 +1,7 @@
 These methods are used to verify basic functions of SDN controllers.
 
+## Verify
+
 Verify links between switches and hosts in network against supplied topology file.
 
 `fmcheck links [-srd] [--topology=FILE]`
@@ -20,6 +22,41 @@ Verify data consistency between controller datastores in a cluster.
 
 `fmcheck sync-status [-d] [--topology=FILE]`
 
+## Reboot
+
+Reboot a random controller
+
+`fmcheck reboot-random-controller [-d] [--topology=FILE]`
+
+Reboot a specific controller
+
+`fmcheck reboot-controller <name> [-d] [--topology=FILE]`
+
+Reboot the owner of a cluster of a given switch
+
+`fmcheck reboot-controller-by-switch <name> [-d] [--topology=FILE]`
+
+Reboot the owner of a cluster of a random switch
+
+`fmcheck reboot-controller-by-random-switch [-d] [--topology=FILE]`
+
+Reboot a random switch
+
+`fmcheck reboot-random-switch [-d] [--topology=FILE]`
+
+Reboot a specific switch
+
+`fmcheck reboot-switch <name> [-d] [--topology=FILE]`
+
+Reboot a specific controller VM
+
+`fmcheck reboot-controller-vm <name> [-d] [--topology=FILE]`
+
+Reboot a random controller VM
+
+`fmcheck reboot-random-controller-vm [-d] [--topology=FILE]`
+
+## Isolate
 
 Isolate commands implement an iptables rule in the controller VM to restrict communication between controllers
 
