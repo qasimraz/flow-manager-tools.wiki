@@ -24,7 +24,7 @@ Verify data consistency between controller datastores in a cluster.
 
 ## Reboot
 
-Reboot a random controller
+Reboot a random controller (stop and start the process)
 
 `fmcheck reboot-random-controller [-d] [--topology=FILE]`
 
@@ -42,7 +42,7 @@ Reboot the owner of a cluster of a random switch
 
 Reboot a random switch
 
-`fmcheck reboot-random-switch [-d] [--topology=FILE]`
+`fmcheck reboot-random-switch [-d] [--topology=FILE]` (reboots the physical/virtual switch)
 
 Reboot a specific switch
 
@@ -50,7 +50,7 @@ Reboot a specific switch
 
 Reboot a specific controller VM
 
-`fmcheck reboot-controller-vm <name> [-d] [--topology=FILE]`
+`fmcheck reboot-controller-vm <name> [-d] [--topology=FILE]` (reboots virtual machine of remote controller)
 
 Reboot a random controller VM
 
@@ -61,6 +61,9 @@ Reboot a random controller VM
 Isolate commands implement an iptables rule in the controller VM to restrict communication between controllers
 
 `fmcheck isolate-random-ctrl <seconds> [-d] [--topology=FILE]`
+
 `fmcheck isolate-ctrl <controller_name> <seconds> [-d] [--topology=FILE]`
+
 `fmcheck isolate-random-ctrl-switch <seconds> [-d] [--topology=FILE]`
+
 `fmcheck isolate-ctrl-switch <switch_name> <seconds> [-d] [--topology=FILE]`
