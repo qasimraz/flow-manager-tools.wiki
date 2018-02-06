@@ -1,5 +1,12 @@
 These methods are used to verify basic functions of SDN controllers.
 
+- [Verify](#verify)
+- [Reboot](#reboot)
+- [Isolate](#isolate)
+- [Break](#break)
+- [Delete](#delete)
+- [Get Stats](#get stats)
+
 ## Verify
 
 Verify links between switches and hosts in network against supplied topology file.
