@@ -71,15 +71,25 @@ Reboot a random controller VM
 
 Isolate commands implement an iptables rule in the controller VM to restrict communication between controllers
 
+Random controller isolate
+
 `fmcheck isolate-random-ctrl <seconds> [-d] [--topology=FILE]`
+
+Specific controller isolate
 
 `fmcheck isolate-ctrl <controller_name> <seconds> [-d] [--topology=FILE]`
 
+Isolate a controller that has ownership over a random switch
+
 `fmcheck isolate-random-ctrl-switch <seconds> [-d] [--topology=FILE]`
+
+Isolate a controller that has ownership over a specific switch
 
 `fmcheck isolate-ctrl-switch <switch_name> <seconds> [-d] [--topology=FILE]`
 
 ## Break
+
+Not implemented
 
 `fmcheck break-random-gw-switch <seconds> [-d] [--topology=FILE]`
 
@@ -91,11 +101,19 @@ Isolate commands implement an iptables rule in the controller VM to restrict com
 
 ## Delete
 
+Delete groups in a random switch
+
 `fmcheck delete-random-groups [-d] [--topology=FILE]`
+
+Delete groups in a specific switch
 
 `fmcheck delete-groups <name> [-d] [--topology=FILE]`
 
+Delete flows in a random switch
+
 `fmcheck delete-random-flows [-d] [--topology=FILE]`
+
+Delete flows in a specific switch
 
 `fmcheck delete-flows <name> [-d] [--topology=FILE]`
 
