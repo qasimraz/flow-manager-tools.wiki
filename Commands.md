@@ -39,6 +39,10 @@ Reboot a specific controller
 
 `fmcheck reboot-controller <name> [-d] [--topology=FILE]`
 
+Reboot all controllers
+
+`fmcheck reboot-controller-all <name> [-d] [--topology=FILE]`
+
 Reboot the owner of a cluster of a given switch
 
 `fmcheck reboot-controller-by-switch <name> [-d] [--topology=FILE]`
