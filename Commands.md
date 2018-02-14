@@ -89,7 +89,7 @@ Isolate a controller that has ownership over a specific switch
 
 ## Break
 
-Not implemented
+Not implemented, as this test is very environment specific and require a hard reset on-site.
 
 `fmcheck break-random-gw-switch <seconds> [-d] [--topology=FILE]`
 
